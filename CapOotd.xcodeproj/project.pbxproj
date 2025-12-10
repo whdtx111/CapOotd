@@ -1,0 +1,518 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E81000001 /* CapOotdApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000002 /* CapOotdApp.swift */; };
+		E81000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000004 /* ContentView.swift */; };
+		E81000005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E81000006 /* Assets.xcassets */; };
+		E81000007 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E81000008 /* Preview Assets.xcassets */; };
+		E81000009 /* ClothingItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100000A /* ClothingItem.swift */; };
+		E8100000B /* WeatherModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100000C /* WeatherModel.swift */; };
+		E8100000D /* OutfitRecommendation.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100000E /* OutfitRecommendation.swift */; };
+		E8100000F /* AIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000010 /* AIService.swift */; };
+		E81000011 /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000012 /* WeatherService.swift */; };
+		E81000013 /* ImageRecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000014 /* ImageRecognitionService.swift */; };
+		E81000015 /* WardrobeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000016 /* WardrobeManager.swift */; };
+		E81000017 /* OutfitGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000018 /* OutfitGenerator.swift */; };
+		E81000019 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100001A /* HomeView.swift */; };
+		E8100001B /* WardrobeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100001C /* WardrobeView.swift */; };
+		E8100001D /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100001E /* CameraView.swift */; };
+		E8100001F /* OutfitPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000020 /* OutfitPreviewView.swift */; };
+		E81000021 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000022 /* SettingsView.swift */; };
+		E81000023 /* ClothingDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000024 /* ClothingDetailView.swift */; };
+		E81000025 /* RecommendationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000026 /* RecommendationView.swift */; };
+		E81000027 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000028 /* OnboardingView.swift */; };
+		E81000029 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100002A /* Extensions.swift */; };
+		E8100002B /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100002C /* Constants.swift */; };
+		E8100002D /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100002E /* LocationManager.swift */; };
+		E8100002F /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000030 /* ImagePicker.swift */; };
+		E81000031 /* ClothingCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000032 /* ClothingCard.swift */; };
+		E81000033 /* WeatherCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000034 /* WeatherCard.swift */; };
+		E81000035 /* CategoryPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000036 /* CategoryPicker.swift */; };
+		E81000037 /* OutfitCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81000038 /* OutfitCard.swift */; };
+		E81000039 /* AnimatedButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100003A /* AnimatedButton.swift */; };
+		E8100003B /* UserPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100003C /* UserPreferences.swift */; };
+		E8100003D /* SceneContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8100003E /* SceneContext.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		E81000040 /* CapOotd.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CapOotd.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E81000002 /* CapOotdApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapOotdApp.swift; sourceTree = "<group>"; };
+		E81000004 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E81000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E81000008 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		E8100000A /* ClothingItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClothingItem.swift; sourceTree = "<group>"; };
+		E8100000C /* WeatherModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherModel.swift; sourceTree = "<group>"; };
+		E8100000E /* OutfitRecommendation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutfitRecommendation.swift; sourceTree = "<group>"; };
+		E81000010 /* AIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIService.swift; sourceTree = "<group>"; };
+		E81000012 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		E81000014 /* ImageRecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageRecognitionService.swift; sourceTree = "<group>"; };
+		E81000016 /* WardrobeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WardrobeManager.swift; sourceTree = "<group>"; };
+		E81000018 /* OutfitGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutfitGenerator.swift; sourceTree = "<group>"; };
+		E8100001A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		E8100001C /* WardrobeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WardrobeView.swift; sourceTree = "<group>"; };
+		E8100001E /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		E81000020 /* OutfitPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutfitPreviewView.swift; sourceTree = "<group>"; };
+		E81000022 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E81000024 /* ClothingDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClothingDetailView.swift; sourceTree = "<group>"; };
+		E81000026 /* RecommendationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationView.swift; sourceTree = "<group>"; };
+		E81000028 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		E8100002A /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		E8100002C /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		E8100002E /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		E81000030 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		E81000032 /* ClothingCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClothingCard.swift; sourceTree = "<group>"; };
+		E81000034 /* WeatherCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherCard.swift; sourceTree = "<group>"; };
+		E81000036 /* CategoryPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryPicker.swift; sourceTree = "<group>"; };
+		E81000038 /* OutfitCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutfitCard.swift; sourceTree = "<group>"; };
+		E8100003A /* AnimatedButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedButton.swift; sourceTree = "<group>"; };
+		E8100003C /* UserPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPreferences.swift; sourceTree = "<group>"; };
+		E8100003E /* SceneContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneContext.swift; sourceTree = "<group>"; };
+		E81000041 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E81000050 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E81000060 = {
+			isa = PBXGroup;
+			children = (
+				E81000061 /* CapOotd */,
+				E81000062 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E81000061 /* CapOotd */ = {
+			isa = PBXGroup;
+			children = (
+				E81000063 /* App */,
+				E81000064 /* Models */,
+				E81000065 /* Views */,
+				E81000066 /* Services */,
+				E81000067 /* Utils */,
+				E81000068 /* Components */,
+				E81000006 /* Assets.xcassets */,
+				E81000069 /* Preview Content */,
+				E81000041 /* Info.plist */,
+			);
+			path = CapOotd;
+			sourceTree = "<group>";
+		};
+		E81000062 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E81000040 /* CapOotd.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E81000063 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E81000002 /* CapOotdApp.swift */,
+				E81000004 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E81000064 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E8100000A /* ClothingItem.swift */,
+				E8100000C /* WeatherModel.swift */,
+				E8100000E /* OutfitRecommendation.swift */,
+				E8100003C /* UserPreferences.swift */,
+				E8100003E /* SceneContext.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E81000065 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E8100001A /* HomeView.swift */,
+				E8100001C /* WardrobeView.swift */,
+				E8100001E /* CameraView.swift */,
+				E81000020 /* OutfitPreviewView.swift */,
+				E81000022 /* SettingsView.swift */,
+				E81000024 /* ClothingDetailView.swift */,
+				E81000026 /* RecommendationView.swift */,
+				E81000028 /* OnboardingView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E81000066 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E81000010 /* AIService.swift */,
+				E81000012 /* WeatherService.swift */,
+				E81000014 /* ImageRecognitionService.swift */,
+				E81000016 /* WardrobeManager.swift */,
+				E81000018 /* OutfitGenerator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E81000067 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				E8100002A /* Extensions.swift */,
+				E8100002C /* Constants.swift */,
+				E8100002E /* LocationManager.swift */,
+				E81000030 /* ImagePicker.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		E81000068 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				E81000032 /* ClothingCard.swift */,
+				E81000034 /* WeatherCard.swift */,
+				E81000036 /* CategoryPicker.swift */,
+				E81000038 /* OutfitCard.swift */,
+				E8100003A /* AnimatedButton.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		E81000069 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				E81000008 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E81000070 /* CapOotd */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E81000071 /* Build configuration list for PBXNativeTarget "CapOotd" */;
+			buildPhases = (
+				E81000072 /* Sources */,
+				E81000050 /* Frameworks */,
+				E81000073 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CapOotd;
+			productName = CapOotd;
+			productReference = E81000040 /* CapOotd.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E81000080 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E81000070 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = E81000081 /* Build configuration list for PBXProject "CapOotd" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = E81000060;
+			productRefGroup = E81000062 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E81000070 /* CapOotd */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E81000073 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E81000007 /* Preview Assets.xcassets in Resources */,
+				E81000005 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E81000072 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E81000001 /* CapOotdApp.swift in Sources */,
+				E81000003 /* ContentView.swift in Sources */,
+				E81000009 /* ClothingItem.swift in Sources */,
+				E8100000B /* WeatherModel.swift in Sources */,
+				E8100000D /* OutfitRecommendation.swift in Sources */,
+				E8100000F /* AIService.swift in Sources */,
+				E81000011 /* WeatherService.swift in Sources */,
+				E81000013 /* ImageRecognitionService.swift in Sources */,
+				E81000015 /* WardrobeManager.swift in Sources */,
+				E81000017 /* OutfitGenerator.swift in Sources */,
+				E81000019 /* HomeView.swift in Sources */,
+				E8100001B /* WardrobeView.swift in Sources */,
+				E8100001D /* CameraView.swift in Sources */,
+				E8100001F /* OutfitPreviewView.swift in Sources */,
+				E81000021 /* SettingsView.swift in Sources */,
+				E81000023 /* ClothingDetailView.swift in Sources */,
+				E81000025 /* RecommendationView.swift in Sources */,
+				E81000027 /* OnboardingView.swift in Sources */,
+				E81000029 /* Extensions.swift in Sources */,
+				E8100002B /* Constants.swift in Sources */,
+				E8100002D /* LocationManager.swift in Sources */,
+				E8100002F /* ImagePicker.swift in Sources */,
+				E81000031 /* ClothingCard.swift in Sources */,
+				E81000033 /* WeatherCard.swift in Sources */,
+				E81000035 /* CategoryPicker.swift in Sources */,
+				E81000037 /* OutfitCard.swift in Sources */,
+				E81000039 /* AnimatedButton.swift in Sources */,
+				E8100003B /* UserPreferences.swift in Sources */,
+				E8100003D /* SceneContext.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E81000090 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E81000091 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E81000092 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CapOotd/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CapOotd/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CapOotd;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSCameraUsageDescription = "CapOotd needs camera access to capture your clothing items";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "CapOotd needs your location to provide weather-based outfit recommendations";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "CapOotd needs photo library access to save and manage your wardrobe";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.capootd.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E81000093 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CapOotd/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CapOotd/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CapOotd;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSCameraUsageDescription = "CapOotd needs camera access to capture your clothing items";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "CapOotd needs your location to provide weather-based outfit recommendations";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "CapOotd needs photo library access to save and manage your wardrobe";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.capootd.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E81000071 /* Build configuration list for PBXNativeTarget "CapOotd" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E81000092 /* Debug */,
+				E81000093 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E81000081 /* Build configuration list for PBXProject "CapOotd" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E81000090 /* Debug */,
+				E81000091 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E81000080 /* Project object */;
+}
